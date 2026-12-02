@@ -1,0 +1,21 @@
+<section class="register-page">
+  <div class="register-card">
+    <p class="eyebrow">EMPLOYEE MANAGEMENT</p>
+    <h1>Create your account</h1>
+    <p class="intro">Register an administrator account to manage your team.</p>
+    <form (ngSubmit)="register()" #form="ngForm">
+      <label for="fullName">Full name</label>
+      <input id="fullName" name="fullName" [(ngModel)]="fullName" required minlength="2" autocomplete="name" placeholder="Jane Smith">
+      <label for="email">Email address</label>
+      <input id="email" name="email" [(ngModel)]="email" required email type="email" autocomplete="email" placeholder="jane@company.com">
+      <label for="password">Password</label>
+      <input id="password" name="password" [(ngModel)]="password" required minlength="8" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+      <label for="confirmation">Confirm password</label>
+      <input id="confirmation" name="confirmation" [(ngModel)]="confirmation" required type="password" autocomplete="new-password" placeholder="Enter password again">
+      <p class="success" *ngIf="message" role="status">{{ message }}</p>
+      <p class="error" *ngIf="error" role="alert">{{ error }}</p>
+      <button type="submit" [disabled]="form.invalid">Create account</button>
+    </form>
+    <p class="signin">Already registered? <a routerLink="/login">Sign in</a></p>
+  </div>
+</section>

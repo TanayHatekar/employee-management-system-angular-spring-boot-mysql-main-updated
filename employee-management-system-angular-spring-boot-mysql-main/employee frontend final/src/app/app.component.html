@@ -1,0 +1,15 @@
+<header class="app-header">
+  <a class="brand" routerLink="/home" aria-label="Employee Management System home">
+    <span class="brand-mark">EMS</span>
+    <span><strong>Employee Management</strong><small>Spring Boot + Angular Project</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+    <a routerLink="/show-all-employees" routerLinkActive="active">Employees</a>
+    <a routerLink="/add-employee" routerLinkActive="active" class="nav-cta">+ Add employee</a>
+    <a routerLink="/login" routerLinkActive="active">Admin login</a>
+    <a routerLink="/register" routerLinkActive="active">Register</a>
+  </nav>
+</header>
+<main class="app-content"><router-outlet></router-outlet></main>
+<footer class="footer"><span>Employee Management System</span><span class="footer-dot">•</span><span>Built with Angular, Spring Boot and MySQL</span></footer>
