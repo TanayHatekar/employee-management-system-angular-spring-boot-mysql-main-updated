@@ -3,3 +3,36 @@
 .main-nav { align-items:center; display:flex; gap:8px; }.main-nav a { border-radius:6px; color:#d9e2ec; font-size:14px; padding:9px 12px; text-decoration:none; }.main-nav a:hover,.main-nav a.active { background:rgba(255,255,255,.12); color:#fff; }.main-nav .nav-cta { background:#f6ad55; color:#102a43; font-weight:700; }.main-nav .nav-cta:hover,.main-nav .nav-cta.active { background:#fbd38d; color:#102a43; }
 .app-content { min-height:calc(100vh - 126px); }.footer { background:#102a43; color:#cbd8e6; display:flex; font-size:13px; gap:10px; justify-content:center; padding:18px; text-align:center; }.footer-dot { color:#f6ad55; }
 @media (max-width:760px) { .app-header { align-items:flex-start; flex-direction:column; gap:12px; padding:14px 20px; }.main-nav { flex-wrap:wrap; }.main-nav a { padding:7px 9px; }.footer { flex-wrap:wrap; } }
+
+
+.welcome-user {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  margin-left: 12px;
+}
+
+.role-badge {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 8px;
+}
+
+.logout-btn {
+  background: #f0a943;
+  color: #142d45;
+  border: none;
+  padding: 10px 17px;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.logout-btn:hover {
+  background: #ffc36b;
+}

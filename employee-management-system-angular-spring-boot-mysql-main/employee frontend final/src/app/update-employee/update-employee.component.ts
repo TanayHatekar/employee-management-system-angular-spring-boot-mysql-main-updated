@@ -3,6 +3,7 @@ import { Employee } from '../employee';
 import { Router } from '@angular/router';
 import { EmployeeService } from '../employee.service';
 import { ActivatedRoute } from '@angular/router';
+import { CommonModule } from '@angular/common';
 
 
 @Component({

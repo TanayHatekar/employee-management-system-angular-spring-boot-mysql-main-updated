@@ -1,0 +1,25 @@
+﻿# Java / Maven generated files
+**/target/
+**/build/
+**/*.class
+
+# Node.js dependencies
+**/node_modules/
+
+# Angular generated files
+**/dist/
+**/.angular/
+**/coverage/
+
+# IDE generated files
+**/.idea/
+
+# Temporary files
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example

@@ -2,7 +2,6 @@ package com.example.demo.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -28,7 +27,6 @@ public class EmployeeController {
 	private EmployeeRepository employeeRepository;
 	
 	//get all data
-	@CrossOrigin(origins = "http://localhost:4200")
 	@GetMapping("/employees")
 	public List <Employee> getAllEmployees(){
 		return employeeRepository.findAll();
@@ -37,7 +35,6 @@ public class EmployeeController {
 	
 	
 	//create 
-	@CrossOrigin(origins = "http://localhost:4200")
 	@PostMapping("/employees")
 	public Employee createEmployee(@RequestBody Employee employee)
 	{
@@ -46,7 +43,6 @@ public class EmployeeController {
 	
 	
 	// get data by id 
-	@CrossOrigin(origins = "http://localhost:4200")
 	@GetMapping("/employees/{id}")
 	public ResponseEntity<Employee> getByID(@PathVariable Long id) {
 		Employee employee = employeeRepository.findById(id).
@@ -56,7 +52,6 @@ public class EmployeeController {
 	
 	
 	//update data 
-	@CrossOrigin(origins = "http://localhost:4200")
 	@PutMapping ("/employees/{id}")
 	public ResponseEntity<Employee> updateEmployeeByID(@PathVariable Long id, @RequestBody Employee employeeDetails){
 		Employee employee = employeeRepository.findById(id).
@@ -78,7 +73,6 @@ public class EmployeeController {
 	
 	
 	
-	@CrossOrigin(origins = "http://localhost:4200")
 	@DeleteMapping("/employees/{id}")
 	public ResponseEntity <Map<String, Boolean> >deleteEmployee(@PathVariable Long id){
 		

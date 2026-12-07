@@ -1,0 +1,56 @@
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-5">
+      <div class="card shadow p-4">
+        <h2 class="text-center mb-2">Employee Login</h2>
+
+        <p class="text-center text-muted mb-4">
+          Sign in to access your employee dashboard
+        </p>
+
+        <form (ngSubmit)="login()" #loginForm="ngForm">
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              name="email"
+              [(ngModel)]="email"
+              placeholder="Enter your email"
+              required
+              email
+            />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input
+              type="password"
+              class="form-control"
+              name="password"
+              [(ngModel)]="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <div class="alert alert-danger" *ngIf="error">
+            {{ error }}
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary w-100"
+            [disabled]="loading || loginForm.invalid">
+            {{ loading ? 'Signing in...' : 'Login as Employee' }}
+          </button>
+        </form>
+
+        <div class="text-center mt-3">
+          <a routerLink="/home">Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

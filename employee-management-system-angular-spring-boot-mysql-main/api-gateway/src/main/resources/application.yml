@@ -1,21 +1,35 @@
+
 server:
   port: ${PORT:8081}
+
 spring:
   application:
     name: api-gateway
+
   cloud:
     gateway:
       globalcors:
+        add-to-simple-url-handler-mapping: true
         cors-configurations:
           '[/**]':
-            allowedOrigins: "${FRONTEND_ORIGIN:http://localhost:4200}"
-            allowedMethods: [GET, POST, PUT, DELETE, OPTIONS]
-            allowedHeaders: "*"
+            allowedOrigins:
+              - "http://localhost:63883"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "*"
+            maxAge: 3600
+
       routes:
         - id: employee-service
           uri: ${EMPLOYEE_SERVICE_URL:http://localhost:8080}
           predicates:
             - Path=/api/v1/employees/**,/api/v1/admin/**
+
         - id: auth-service
           uri: ${AUTH_SERVICE_URL:http://localhost:8082}
           predicates:
